@@ -1,0 +1,44 @@
+[
+  {
+    "tool": "ccb3sum",
+    "bytes": 1000000,
+    "digest": "c211bb2e5afbd0efa21659d5578ea30217d5382734be1b494faf705d9aa202a1",
+    "peak_rss_bytes": 1933312,
+    "seconds": 0.79
+  },
+  {
+    "tool": "b3sum",
+    "bytes": 1000000,
+    "digest": "c211bb2e5afbd0efa21659d5578ea30217d5382734be1b494faf705d9aa202a1",
+    "peak_rss_bytes": 3702784,
+    "seconds": 0.52
+  },
+  {
+    "tool": "ccb3sum",
+    "bytes": 100000000,
+    "digest": "4377e6f07ea942dac44631c949a4c0477a7ea74e2e22b75ad486c33aa7efc8c0",
+    "peak_rss_bytes": 1933312,
+    "seconds": 0.3
+  },
+  {
+    "tool": "b3sum",
+    "bytes": 100000000,
+    "digest": "4377e6f07ea942dac44631c949a4c0477a7ea74e2e22b75ad486c33aa7efc8c0",
+    "peak_rss_bytes": 102809600,
+    "seconds": 0.02
+  },
+  {
+    "tool": "ccb3sum",
+    "bytes": 2000000000,
+    "digest": "e7fc421dc1e8edf648ce9f3c2e467beb6e8bfef47723c09e1121e47517a999ad",
+    "peak_rss_bytes": 1933312,
+    "seconds": 6.33
+  },
+  {
+    "tool": "b3sum",
+    "bytes": 2000000000,
+    "digest": "e7fc421dc1e8edf648ce9f3c2e467beb6e8bfef47723c09e1121e47517a999ad",
+    "peak_rss_bytes": 1481801728,
+    "seconds": 1.29
+  }
+]

@@ -1,0 +1,9 @@
+[package]
+name = "ccb3sum"
+version = "0.1.0"
+edition = "2021"
+description = "An educational streaming BLAKE3 implementation"
+
+[dev-dependencies]
+blake3 = "1"
+serde_json = "1"
